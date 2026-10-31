@@ -1,0 +1,18 @@
+{
+  "validation_pixel_metrics": {
+    "dice_coef": 0.8931,
+    "iou": 0.8101,
+    "loss": 0.1206
+  },
+  "validation_image_level": {
+    "accuracy": 1.0,
+    "tp": 61,
+    "tn": 4,
+    "fp": 0,
+    "fn": 0
+  },
+  "train_images": 367,
+  "val_images": 65,
+  "input_size": 384,
+  "epochs_run": 40
+}

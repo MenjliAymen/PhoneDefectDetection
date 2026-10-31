@@ -1,0 +1,15 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Data and generated files
+Images/
+cache/
+results/
+_old/
