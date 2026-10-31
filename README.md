@@ -37,7 +37,11 @@ The repo includes a trained model (`models/scratch_unet.keras`), so you can run 
 python app.py
 ```
 
-Open http://127.0.0.1:7860, then upload a photo or click one of the samples. Under **Settings** you can adjust:
+Open http://127.0.0.1:7860, then upload a photo or click one of the samples. Detection runs automatically.
+
+**Cropping:** if the phone only fills part of the photo, click two opposite corners of the phone on the image. Detection then re-runs on just that area. **Use whole image** undoes the crop. The model works best when the screen fills most of the frame.
+
+Under **Settings** you can adjust:
 
 - **Sensitivity threshold**: lower finds fainter scratches but may add false alarms.
 - **Minimum scratch size**: filters out tiny specks.
